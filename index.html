@@ -18,7 +18,7 @@
 <p>I build real-time systems for wearable and everyday devices. In audiovisual communication, I built VoxSync, which makes a speaker's lips match a live speech translation on AR glasses and in Zoom calls. In wearable sensing, I use the motion sensors, microphones, and GPS on watches, glasses, and phones to recognize what people are doing and where they are.</p>
 <p>Before Northwestern, I received my B.S. in Computer Science from Rutgers University.</p>
 <p class="links">
-<a href="mailto:jin2598972405@gmail.com">Email</a> /
+<a href="mailto:zhefujin2027@u.northwestern.edu">Email</a> /
 <a href="files/Zhefu_Jin_CV.pdf">CV</a> /
 <a href="https://openreview.net/profile?id=~Zhefu_Jin2">OpenReview</a> /
 <a href="https://orcid.org/0000-0002-0691-970X">ORCID</a> /
@@ -41,6 +41,18 @@
 <p>VoxSync re-renders a speaker's mouth to match translated speech while the conversation is happening, keeping pace with a 25 fps camera on one H100 GPU. I built the live demos for the browser, RayNeo X3 Pro AR glasses, and Zoom calls, and the GPU lip-sync service behind the lab's dubbing platform, now AstraClips.</p>
 <p class="note">The demo shows the glasses wearer's view. The speaker talks in Mandarin, and the inset shows the speaker's face re-rendered to match the English translation.</p>
 </div>
+</div>
+
+<div class="paper">
+<h3>Pedestrian Localization from Wearable Motion Sensors and GPS</h3>
+<p class="venue">SPICE Lab, October 2026 to present</p>
+<p>I train an inertial odometry model for AR glasses and phones using the device's own GPS as the only supervision, so that a person's location can still be tracked when GPS drops out. In preliminary offline tests on Aria glasses recordings, combining the predicted motion with GPS reduced mean horizontal error from 4.92 m with raw GPS to 4.01 m.</p>
+</div>
+
+<div class="paper">
+<h3>Activity Recognition from Wrist Motion and Audio</h3>
+<p class="venue">SPICE Lab, October 2026 to present</p>
+<p>A real-time system that fuses smartwatch motion and audio with pretrained encoders. It includes Wear OS and phone apps and a Python hub, each able to run the models. I evaluate fusion methods with leave-one-participant-out tests on SAMoSA, including noisy audio and microphone-off conditions.</p>
 </div>
 
 <h2>Papers</h2>
